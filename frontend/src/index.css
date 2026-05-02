@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  th,
+  td {
+    border: 1px solid gray;
+    padding: 0 0.5rem;
+  }
+}
+
+@layer utilities {
+  .input {
+    @apply border border-gray-400 px-2 py-2 mb-1 rounded outline-none hover:border-blue-400 focus:border-blue-400;
+  }
+}
